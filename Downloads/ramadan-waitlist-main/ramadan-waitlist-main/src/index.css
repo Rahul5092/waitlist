@@ -1,0 +1,118 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap');
+
+/* Ramadan-themed design system - Warm golds, deep emerald, cream backgrounds */
+
+@layer base {
+  :root {
+    --background: 43 27% 96%;
+    --foreground: 160 25% 15%;
+
+    --card: 43 35% 98%;
+    --card-foreground: 160 25% 15%;
+
+    --popover: 43 35% 98%;
+    --popover-foreground: 160 25% 15%;
+
+    --primary: 160 45% 25%;
+    --primary-foreground: 43 30% 95%;
+
+    --secondary: 43 50% 88%;
+    --secondary-foreground: 160 25% 15%;
+
+    --muted: 43 20% 92%;
+    --muted-foreground: 160 15% 40%;
+
+    --accent: 43 80% 55%;
+    --accent-foreground: 160 25% 15%;
+
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 43 25% 85%;
+    --input: 43 25% 85%;
+    --ring: 160 45% 25%;
+
+    --radius: 0.75rem;
+
+    --sidebar-background: 160 30% 18%;
+    --sidebar-foreground: 43 30% 95%;
+    --sidebar-primary: 43 80% 55%;
+    --sidebar-primary-foreground: 160 25% 15%;
+    --sidebar-accent: 160 35% 25%;
+    --sidebar-accent-foreground: 43 30% 95%;
+    --sidebar-border: 160 25% 25%;
+    --sidebar-ring: 43 80% 55%;
+
+    /* Custom colors */
+    --gold: 43 80% 55%;
+    --gold-light: 43 70% 75%;
+    --gold-dark: 43 80% 40%;
+    --emerald: 160 45% 25%;
+    --emerald-light: 160 35% 40%;
+    --cream: 43 35% 98%;
+    --cream-dark: 43 27% 92%;
+
+    /* Gradients */
+    --gradient-gold: linear-gradient(135deg, hsl(43 80% 55%) 0%, hsl(43 80% 40%) 100%);
+    --gradient-emerald: linear-gradient(135deg, hsl(160 45% 30%) 0%, hsl(160 45% 18%) 100%);
+    --gradient-warm: linear-gradient(135deg, hsl(43 35% 98%) 0%, hsl(43 27% 92%) 100%);
+
+    /* Shadows */
+    --shadow-soft: 0 4px 20px -4px hsl(160 25% 15% / 0.08);
+    --shadow-card: 0 8px 32px -8px hsl(160 25% 15% / 0.12);
+    --shadow-gold: 0 4px 20px -4px hsl(43 80% 55% / 0.3);
+  }
+
+  .dark {
+    --background: 160 25% 8%;
+    --foreground: 43 30% 95%;
+
+    --card: 160 25% 12%;
+    --card-foreground: 43 30% 95%;
+
+    --popover: 160 25% 12%;
+    --popover-foreground: 43 30% 95%;
+
+    --primary: 43 80% 55%;
+    --primary-foreground: 160 25% 10%;
+
+    --secondary: 160 25% 18%;
+    --secondary-foreground: 43 30% 95%;
+
+    --muted: 160 20% 18%;
+    --muted-foreground: 43 20% 65%;
+
+    --accent: 43 80% 55%;
+    --accent-foreground: 160 25% 10%;
+
+    --destructive: 0 62% 45%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 160 20% 20%;
+    --input: 160 20% 20%;
+    --ring: 43 80% 55%;
+
+    --sidebar-background: 160 30% 10%;
+    --sidebar-foreground: 43 30% 95%;
+    --sidebar-primary: 43 80% 55%;
+    --sidebar-primary-foreground: 160 25% 10%;
+    --sidebar-accent: 160 25% 18%;
+    --sidebar-accent-foreground: 43 30% 95%;
+    --sidebar-border: 160 20% 18%;
+    --sidebar-ring: 43 80% 55%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}

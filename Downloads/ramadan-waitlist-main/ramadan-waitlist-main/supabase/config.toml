@@ -1,0 +1,4 @@
+project_id = "memfbrcqrvcdkvpkkkdc"
+
+[functions.verify-pin]
+verify_jwt = false
